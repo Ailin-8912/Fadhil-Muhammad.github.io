@@ -330,3 +330,142 @@ footer {
   padding: 25px 0;
   font-size: 14px;
 }
+
+/* ============================================
+   MOBILE – Navbar tanpa bulat dan turun ke bawah
+   ============================================ */
+@media (max-width: 599px) {
+  /* navbar di mobile jadi kolom */
+  .navbar ul {
+    flex-direction: column;
+    width: 100%;
+    gap: 0;
+    padding: 0;
+  }
+
+  /* link tidak bulat */
+  .navbar a {
+    border-radius: 0;
+    border: none;
+    padding: 14px 0;
+    text-align: center;
+    width: 100%;
+    background: white;
+    display: block;
+    border-bottom: 1px solid #e5e7eb;
+  }
+
+  /* hover mobile */
+  .navbar a:hover {
+    background-color: #eff6ff;
+    color: #1e40af;
+  }
+
+  /* nav container menyesuaikan */
+  .navbar {
+    width: 100%;
+    margin-top: 20px;
+  }
+}
+
+/* ============================================
+   TABLET (600px–1023px)
+   ============================================ */
+@media (min-width: 600px) and (max-width: 1023px) {
+  .navbar ul {
+    gap: 10px;
+    justify-content: center;
+  }
+}
+
+/* ============================================
+   DESKTOP (≥1024px)
+   ============================================ */
+@media (min-width: 1024px) {
+  .navbar ul {
+    gap: 15px;
+  }
+}
+
+/* ============================
+   RESPONSIVE: MOBILE (≤ 599px)
+   ============================ */
+@media (max-width: 599px) {
+  /* GALERI supaya 1 kolom dan tidak berantakan */
+  .gallery {
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+  }
+
+  .card {
+    width: 100%;
+    max-width: 330px;
+    margin: 0 auto;
+  }
+
+  .card img {
+    height: 200px;
+  }
+
+  /* VIDEO dalam .box agar responsif penuh */
+  .box iframe,
+  .box video {
+    width: 100%;
+    height: auto;
+    max-height: 300px;
+  }
+}
+
+/* ============================
+   RESPONSIVE: TABLET (600–1023px)
+   ============================ */
+@media (min-width: 600px) and (max-width: 1023px) {
+  /* Galeri jadi 2 kolom */
+  .gallery {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .card {
+    width: 45%;
+    max-width: 260px;
+  }
+
+  .card img {
+    height: 180px;
+  }
+
+  /* Video */
+  .box iframe,
+  .box video {
+    width: 100%;
+    height: 350px;
+  }
+}
+
+/* ============================
+   RESPONSIVE: DESKTOP (≥ 1024px)
+   ============================ */
+@media (min-width: 1024px) {
+  /* Galeri 3–4 kolom seperti biasa */
+  .gallery {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .card {
+    width: 220px;
+  }
+
+  .card img {
+    height: 180px;
+  }
+
+  /* Video */
+  .box iframe,
+  .box video {
+    width: 100%;
+    height: 420px;
+  }
+}
